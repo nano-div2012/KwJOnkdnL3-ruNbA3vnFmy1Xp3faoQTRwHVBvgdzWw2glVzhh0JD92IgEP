@@ -1,6 +1,9 @@
 {
-  "appName": "Web App",
-  "packageName": "com.example.webapp",
+  "appName": "PosterLab - Create poster satset",
+  "packageName": "com.posterlab.dit4you",
   "orientation": "auto",
-  "permissions": ["internet", "network_state"]
+  "permissions": [
+    "notification",
+    "file_manager"
+  ]
 }
